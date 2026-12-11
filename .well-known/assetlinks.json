@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.wishmelist.wishme",
+    "sha256_cert_fingerprints": ["BC:F4:09:08:E4:8C:22:E9:21:8D:D5:AC:DF:3A:CF:15:77:96:B1:E9:2A:54:36:11:F5:1F:37:84:B9:2E:AC:A0"]
+  }
+}]
